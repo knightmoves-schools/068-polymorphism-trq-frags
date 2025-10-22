@@ -23,7 +23,8 @@ let animals = [
 ]
 
 function listen(animals) {
-    let sounds = [];
+    return animals.map(animal => animal.say());
+}
 
     animals.forEach(animal => {
         if (animal instanceof Cat) {
